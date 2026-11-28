@@ -74,10 +74,10 @@ You can sign up for a new account or use the **1-Click Demo Login** buttons on t
 
 | Layer | Technologies Used |
 | :--- | :--- |
-| **Frontend** | React 18, Vite, Tailwind CSS, React Router v7, Recharts, Lucide Icons, Axios |
-| **Backend** | Node.js (ES Modules), Express.js, Mongoose ODM, express-validator |
-| **Database** | MongoDB Atlas (Cloud Cluster with automated indexing & aggregation) |
-| **Security** | JSON Web Tokens (JWT), bcryptjs password hashing, Helmet, Rate Limiter |
+| **Frontend** | React 18, Vite, Tailwind CSS, React Router v7, Axios |
+| **Backend** | Node.js, Express.js, Mongoose ODM |
+| **Database** | MongoDB Atlas |
+| **Security** | JSON Web Tokens (JWT), bcryptjs password hashing, Helmet, Rate Limiter|
 | **Testing** | Node.js native test runner (`node --test`), Supertest, MongoMemoryServer |
 | **Deployment** | Vercel (Frontend SPA) + Render (Backend Web Service) |
 
